@@ -5,9 +5,9 @@
    "scsbid": "https://apis.data.go.kr/1230000/as/ScsbidInfoService"
   },
   "calls": {
-   "bid": 878,
+   "bid": 993,
    "date": "20261205",
-   "scsbid": 312
+   "scsbid": 359
   }
  },
  "backfill": {
@@ -745,33 +745,33 @@
   "done": true
  },
  "last_run": {
-  "at": "2026-12-05T21:56:49+09:00",
+  "at": "2026-12-05T23:05:13+09:00",
   "calls": {
-   "bid": 878,
+   "bid": 993,
    "date": "20261205",
-   "scsbid": 312
+   "scsbid": 359
   },
   "errors": [],
-  "minutes": 10.1,
+  "minutes": 10.8,
   "steps": [
    [
     "공고",
-    0.9,
+    1.2,
     "ok"
    ],
    [
     "최근낙찰",
-    1.1,
+    1.2,
     "ok"
    ],
    [
     "공고문",
-    0.2,
+    0.0,
     "ok"
    ],
    [
     "물품최근",
-    7.5,
+    8.1,
     "ok"
    ]
   ]
@@ -784,7 +784,7 @@
  },
  "nego_scan": true,
  "nego_scan2": true,
- "notice_last": "2026-12-05T21:46+09:00",
+ "notice_last": "2026-12-05T22:54+09:00",
  "refill": [],
  "rgn_fill": {
   "cursor": null,
@@ -808,6 +808,6 @@
   }
  },
  "thng_mine_fix": true,
- "updated_at": "2026-12-05T21:57:00+09:00",
+ "updated_at": "2026-12-05T23:05:13+09:00",
  "v": 1
 }
