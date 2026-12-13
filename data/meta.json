@@ -5,9 +5,9 @@
    "scsbid": "https://apis.data.go.kr/1230000/as/ScsbidInfoService"
   },
   "calls": {
-   "bid": 728,
-   "date": "20261213",
-   "scsbid": 272
+   "bid": 108,
+   "date": "20261214",
+   "scsbid": 48
   }
  },
  "backfill": {
@@ -27,7 +27,7 @@
   "filled": 46496
  },
  "counts": {
-  "bids": 3384,
+  "bids": 3387,
   "opening": {
    "강원": 30032,
    "경기": 5368,
@@ -69,14 +69,14 @@
   "scsbid": {
    "강원": 30091,
    "경기": 50162,
-   "경남": 43953,
+   "경남": 43961,
    "경북": 50593,
    "광주": 5418,
    "기타": 765,
    "대구": 9797,
    "대전": 6290,
    "부산": 12925,
-   "서울": 27778,
+   "서울": 27781,
    "세종": 2299,
    "울산": 7496,
    "인천": 11201,
@@ -84,9 +84,9 @@
    "전북": 28602,
    "제주": 6482,
    "충남": 36375,
-   "충북": 27663
+   "충북": 27665
   },
-  "scsbid_total": 396797,
+  "scsbid_total": 396810,
   "thng": {
    "강원": 5818,
    "경기": 13608,
@@ -745,90 +745,33 @@
   "done": true
  },
  "last_run": {
-  "at": "2026-12-13T19:30:37+09:00",
+  "at": "2026-12-14T03:42:11+09:00",
   "calls": {
-   "bid": 728,
-   "date": "20261213",
-   "scsbid": 272
+   "bid": 108,
+   "date": "20261214",
+   "scsbid": 48
   },
-  "errors": [
-   "물품최근: ApiError: NET: getScsbidListSttusThng: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1230000/ScsbidInfoService/getScsbidListSttusThng?serviceKey=***&type=json&inqryDiv=1&inqryBgnDt=202611031919&inqryEndDt=202612131919&pageNo=1&numOfRows=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x704821d2ef00>, 'Connection to apis.data.go.kr timed out. (connect timeout=15)'))"
-  ],
-  "minutes": 11.5,
+  "errors": [],
+  "minutes": 4.7,
   "steps": [
    [
-    "공고문",
-    0.0,
+    "공고",
+    0.5,
     "ok"
    ],
    [
-    "상세",
-    0.0,
+    "최근낙찰",
+    0.4,
+    "ok"
+   ],
+   [
+    "공고문",
+    0.2,
     "ok"
    ],
    [
     "물품최근",
-    11.2,
-    "오류"
-   ],
-   [
-    "빈달",
-    0.0,
-    "ok"
-   ],
-   [
-    "물품과거",
-    0.0,
-    "ok"
-   ],
-   [
-    "물품상세",
-    0.0,
-    "ok"
-   ],
-   [
-    "물품곡선",
-    0.0,
-    "ok"
-   ],
-   [
-    "지역보강",
-    0.0,
-    "ok"
-   ],
-   [
-    "A값보강",
-    0.0,
-    "ok"
-   ],
-   [
-    "과거낙찰",
-    0.0,
-    "ok"
-   ],
-   [
-    "상세",
-    0.0,
-    "ok"
-   ],
-   [
-    "과거낙찰",
-    0.0,
-    "ok"
-   ],
-   [
-    "옛낙찰",
-    0.0,
-    "ok"
-   ],
-   [
-    "옛상세",
-    0.0,
-    "ok"
-   ],
-   [
-    "업체정보",
-    0.0,
+    3.2,
     "ok"
    ]
   ]
@@ -836,12 +779,12 @@
  "lim_scan": true,
  "mf_scan": true,
  "model": {
-  "rows": 187862,
-  "updated_at": "2026-12-13T19:17:42+09:00"
+  "rows": 187874,
+  "updated_at": "2026-12-14T03:42:22+09:00"
  },
  "nego_scan": true,
  "nego_scan2": true,
- "notice_last": "2026-12-13T15:42+09:00",
+ "notice_last": "2026-12-14T03:37+09:00",
  "refill": [],
  "rgn_fill": {
   "cursor": null,
@@ -865,6 +808,6 @@
   }
  },
  "thng_mine_fix": true,
- "updated_at": "2026-12-13T19:17:42+09:00",
+ "updated_at": "2026-12-14T03:42:22+09:00",
  "v": 1
 }
