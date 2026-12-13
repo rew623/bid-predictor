@@ -745,89 +745,38 @@
   "done": true
  },
  "last_run": {
-  "at": "2026-12-13T15:54:26+09:00",
+  "at": "2026-12-13T19:17:34+09:00",
   "calls": {
    "bid": 728,
    "date": "20261213",
    "scsbid": 272
   },
-  "errors": [],
-  "minutes": 3.6,
+  "errors": [
+   "공고: ApiError: NET: getBidPblancListInfoCnstwk: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1230000/BidPublicInfoService04/getBidPblancListInfoCnstwk?serviceKey=***&type=json&inqryDiv=1&inqryBgnDt=202612111854&inqryEndDt=202612131854&pageNo=1&numOfRows=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x78bd6d7a8290>, 'Connection to apis.data.go.kr timed out. (connect timeout=15)'))",
+   "최근낙찰: 한도 소진 (network)",
+   "물품최근: 한도 소진 (network)"
+  ],
+  "minutes": 22.6,
   "steps": [
+   [
+    "공고",
+    16.7,
+    "오류"
+   ],
+   [
+    "최근낙찰",
+    5.6,
+    "한도"
+   ],
    [
     "공고문",
     0.0,
     "ok"
    ],
    [
-    "상세",
-    0.1,
-    "ok"
-   ],
-   [
     "물품최근",
-    3.0,
-    "ok"
-   ],
-   [
-    "빈달",
     0.0,
-    "ok"
-   ],
-   [
-    "물품과거",
-    0.0,
-    "ok"
-   ],
-   [
-    "물품상세",
-    0.0,
-    "ok"
-   ],
-   [
-    "물품곡선",
-    0.0,
-    "ok"
-   ],
-   [
-    "지역보강",
-    0.0,
-    "ok"
-   ],
-   [
-    "A값보강",
-    0.0,
-    "ok"
-   ],
-   [
-    "과거낙찰",
-    0.0,
-    "ok"
-   ],
-   [
-    "상세",
-    0.0,
-    "ok"
-   ],
-   [
-    "과거낙찰",
-    0.0,
-    "ok"
-   ],
-   [
-    "옛낙찰",
-    0.0,
-    "ok"
-   ],
-   [
-    "옛상세",
-    0.0,
-    "ok"
-   ],
-   [
-    "업체정보",
-    0.0,
-    "ok"
+    "한도"
    ]
   ]
  },
@@ -835,7 +784,7 @@
  "mf_scan": true,
  "model": {
   "rows": 187862,
-  "updated_at": "2026-12-13T15:48:53+09:00"
+  "updated_at": "2026-12-13T19:17:42+09:00"
  },
  "nego_scan": true,
  "nego_scan2": true,
@@ -863,6 +812,6 @@
   }
  },
  "thng_mine_fix": true,
- "updated_at": "2026-12-13T15:54:26+09:00",
+ "updated_at": "2026-12-13T19:17:42+09:00",
  "v": 1
 }
