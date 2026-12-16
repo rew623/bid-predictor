@@ -5,9 +5,9 @@
    "scsbid": "https://apis.data.go.kr/1230000/as/ScsbidInfoService"
   },
   "calls": {
-   "bid": 1327,
-   "date": "20261216",
-   "scsbid": 801
+   "bid": 123,
+   "date": "20261217",
+   "scsbid": 49
   }
  },
  "backfill": {
@@ -27,7 +27,7 @@
   "filled": 46496
  },
  "counts": {
-  "bids": 2854,
+  "bids": 2851,
   "opening": {
    "강원": 30154,
    "경기": 5392,
@@ -748,33 +748,33 @@
   "done": true
  },
  "last_run": {
-  "at": "2026-12-17T00:12:41+09:00",
+  "at": "2026-12-17T00:54:45+09:00",
   "calls": {
-   "bid": 1327,
-   "date": "20261216",
-   "scsbid": 801
+   "bid": 123,
+   "date": "20261217",
+   "scsbid": 49
   },
   "errors": [],
-  "minutes": 14.0,
+  "minutes": 11.9,
   "steps": [
    [
     "공고",
-    1.6,
+    1.3,
     "ok"
    ],
    [
     "최근낙찰",
-    2.4,
+    1.6,
     "ok"
    ],
    [
     "공고문",
-    3.7,
+    0.0,
     "ok"
    ],
    [
     "물품최근",
-    6.0,
+    8.5,
     "ok"
    ]
   ]
@@ -787,7 +787,7 @@
  },
  "nego_scan": true,
  "nego_scan2": true,
- "notice_last": "2026-12-16T23:58+09:00",
+ "notice_last": "2026-12-17T00:42+09:00",
  "refill": [],
  "rgn_fill": {
   "cursor": null,
@@ -811,6 +811,6 @@
   }
  },
  "thng_mine_fix": true,
- "updated_at": "2026-12-17T00:12:51+09:00",
+ "updated_at": "2026-12-17T00:54:45+09:00",
  "v": 1
 }
