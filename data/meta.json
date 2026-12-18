@@ -5,9 +5,7 @@
    "scsbid": "https://apis.data.go.kr/1230000/as/ScsbidInfoService"
   },
   "calls": {
-   "bid": 779,
-   "date": "20261218",
-   "scsbid": 578
+   "date": "20261219"
   }
  },
  "backfill": {
@@ -27,7 +25,7 @@
   "filled": 46496
  },
  "counts": {
-  "bids": 2673,
+  "bids": 2665,
   "opening": {
    "강원": 30206,
    "경기": 5411,
@@ -748,89 +746,36 @@
   "done": true
  },
  "last_run": {
-  "at": "2026-12-18T20:17:01+09:00",
+  "at": "2026-12-19T02:02:24+09:00",
   "calls": {
-   "bid": 779,
-   "date": "20261218",
-   "scsbid": 578
+   "date": "20261219"
   },
-  "errors": [],
-  "minutes": 7.7,
+  "errors": [
+   "공고: ApiError: NET: getBidPblancListInfoCnstwk: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1230000/BidPublicInfoService04/getBidPblancListInfoCnstwk?serviceKey=***&type=json&inqryDiv=1&inqryBgnDt=202612170137&inqryEndDt=202612190137&pageNo=1&numOfRows=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7ff603c63bc0>, 'Connection to apis.data.go.kr timed out. (connect timeout=15)'))",
+   "최근낙찰: 한도 소진 (network)",
+   "물품최근: 한도 소진 (network)"
+  ],
+  "minutes": 25.3,
   "steps": [
    [
-    "공고문",
-    2.3,
-    "ok"
+    "공고",
+    16.7,
+    "오류"
    ],
    [
-    "상세",
-    1.1,
+    "최근낙찰",
+    5.6,
+    "한도"
+   ],
+   [
+    "공고문",
+    2.7,
     "ok"
    ],
    [
     "물품최근",
-    3.5,
-    "ok"
-   ],
-   [
-    "빈달",
     0.0,
-    "ok"
-   ],
-   [
-    "물품과거",
-    0.0,
-    "ok"
-   ],
-   [
-    "물품상세",
-    0.0,
-    "ok"
-   ],
-   [
-    "물품곡선",
-    0.3,
-    "ok"
-   ],
-   [
-    "지역보강",
-    0.0,
-    "ok"
-   ],
-   [
-    "A값보강",
-    0.0,
-    "ok"
-   ],
-   [
-    "과거낙찰",
-    0.0,
-    "ok"
-   ],
-   [
-    "상세",
-    0.0,
-    "ok"
-   ],
-   [
-    "과거낙찰",
-    0.0,
-    "ok"
-   ],
-   [
-    "옛낙찰",
-    0.0,
-    "ok"
-   ],
-   [
-    "옛상세",
-    0.0,
-    "ok"
-   ],
-   [
-    "업체정보",
-    0.0,
-    "ok"
+    "한도"
    ]
   ]
  },
@@ -838,7 +783,7 @@
  "mf_scan": true,
  "model": {
   "rows": 187490,
-  "updated_at": "2026-12-18T20:17:13+09:00"
+  "updated_at": "2026-12-19T02:02:32+09:00"
  },
  "nego_scan": true,
  "nego_scan2": true,
@@ -866,6 +811,6 @@
   }
  },
  "thng_mine_fix": true,
- "updated_at": "2026-12-18T20:17:13+09:00",
+ "updated_at": "2026-12-19T02:02:32+09:00",
  "v": 1
 }
