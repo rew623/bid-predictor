@@ -5,9 +5,7 @@
    "scsbid": "https://apis.data.go.kr/1230000/as/ScsbidInfoService"
   },
   "calls": {
-   "bid": 741,
-   "date": "20261219",
-   "scsbid": 328
+   "date": "20261220"
   }
  },
  "backfill": {
@@ -748,14 +746,14 @@
   "done": true
  },
  "last_run": {
-  "at": "2026-12-19T19:34:37+09:00",
+  "at": "2026-12-20T01:16:46+09:00",
   "calls": {
-   "bid": 741,
-   "date": "20261219",
-   "scsbid": 328
+   "date": "20261220"
   },
-  "errors": [],
-  "minutes": 3.6,
+  "errors": [
+   "물품최근: ApiError: NET: getScsbidListSttusThng: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1230000/ScsbidInfoService/getScsbidListSttusThng?serviceKey=***&type=json&inqryDiv=1&inqryBgnDt=202611100105&inqryEndDt=202612200105&pageNo=1&numOfRows=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f734b9af830>, 'Connection to apis.data.go.kr timed out. (connect timeout=15)'))"
+  ],
+  "minutes": 11.6,
   "steps": [
    [
     "공고문",
@@ -764,13 +762,13 @@
    ],
    [
     "상세",
-    0.1,
+    0.0,
     "ok"
    ],
    [
     "물품최근",
-    2.8,
-    "ok"
+    11.2,
+    "오류"
    ],
    [
     "빈달",
@@ -789,7 +787,7 @@
    ],
    [
     "물품곡선",
-    0.2,
+    0.0,
     "ok"
    ],
    [
@@ -854,15 +852,15 @@
   "oldest": "20240901"
  },
  "thng_curve": {
-  "done": 9374,
+  "done": 9326,
   "months": 12,
-  "total": 9374
+  "total": 9326
  },
  "thng_detail": {
   "강원": {
-   "done": 2693,
+   "done": 2686,
    "failed": 0,
-   "total": 2693
+   "total": 2686
   }
  },
  "thng_mine_fix": true,
