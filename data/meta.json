@@ -5,9 +5,9 @@
    "scsbid": "https://apis.data.go.kr/1230000/as/ScsbidInfoService"
   },
   "calls": {
-   "bid": 588,
+   "bid": 693,
    "date": "20261227",
-   "scsbid": 234
+   "scsbid": 285
   }
  },
  "backfill": {
@@ -27,7 +27,7 @@
   "filled": 46496
  },
  "counts": {
-  "bids": 1610,
+  "bids": 1611,
   "opening": {
    "강원": 30364,
    "경기": 5485,
@@ -68,47 +68,47 @@
    "충북": 5
   },
   "scsbid": {
-   "강원": 30423,
-   "경기": 51925,
-   "경남": 44743,
-   "경북": 51228,
+   "강원": 30430,
+   "경기": 51939,
+   "경남": 44749,
+   "경북": 51229,
    "광주": 5446,
    "기타": 770,
-   "대구": 10172,
+   "대구": 10173,
    "대전": 6478,
-   "부산": 13136,
-   "서울": 28750,
+   "부산": 13142,
+   "서울": 28758,
    "세종": 2343,
-   "울산": 7647,
+   "울산": 7652,
    "인천": 11448,
-   "전남": 39464,
-   "전북": 28949,
+   "전남": 39474,
+   "전북": 28957,
    "제주": 6574,
-   "충남": 36808,
-   "충북": 27935
+   "충남": 36814,
+   "충북": 27936
   },
-  "scsbid_total": 404239,
+  "scsbid_total": 404312,
   "thng": {
-   "강원": 5948,
-   "경기": 13998,
-   "경남": 8394,
-   "경북": 9471,
+   "강원": 5949,
+   "경기": 14000,
+   "경남": 8395,
+   "경북": 9476,
    "광주": 3683,
-   "기타": 54065,
+   "기타": 54066,
    "대구": 7714,
    "대전": 3026,
-   "부산": 4957,
-   "서울": 15497,
+   "부산": 4958,
+   "서울": 15498,
    "세종": 781,
    "울산": 7491,
    "인천": 4333,
    "전남": 7676,
-   "전북": 5124,
+   "전북": 5126,
    "제주": 2160,
    "충남": 6122,
-   "충북": 9830
+   "충북": 9832
   },
-  "thng_total": 170270
+  "thng_total": 170286
  },
  "detail": {
   "eta_days": 0,
@@ -754,28 +754,24 @@
   "done": true
  },
  "last_run": {
-  "at": "2026-12-27T20:12:28+09:00",
+  "at": "2026-12-27T20:34:27+09:00",
   "calls": {
-   "bid": 588,
+   "bid": 693,
    "date": "20261227",
-   "scsbid": 234
+   "scsbid": 285
   },
-  "errors": [
-   "공고: ApiError: NET: getBidPblancListInfoCnstwk: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1230000/BidPublicInfoService04/getBidPblancListInfoCnstwk?serviceKey=***&type=json&inqryDiv=1&inqryBgnDt=202612251949&inqryEndDt=202612271949&pageNo=1&numOfRows=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f83d8340260>, 'Connection to apis.data.go.kr timed out. (connect timeout=15)'))",
-   "최근낙찰: 한도 소진 (network)",
-   "물품최근: 한도 소진 (network)"
-  ],
-  "minutes": 22.9,
+  "errors": [],
+  "minutes": 4.0,
   "steps": [
    [
     "공고",
-    16.8,
-    "오류"
+    0.4,
+    "ok"
    ],
    [
     "최근낙찰",
-    5.6,
-    "한도"
+    0.6,
+    "ok"
    ],
    [
     "공고문",
@@ -784,20 +780,20 @@
    ],
    [
     "물품최근",
-    0.0,
-    "한도"
+    2.6,
+    "ok"
    ]
   ]
  },
  "lim_scan": true,
  "mf_scan": true,
  "model": {
-  "rows": 187862,
-  "updated_at": "2026-12-27T20:12:41+09:00"
+  "rows": 186773,
+  "updated_at": "2026-12-27T20:34:38+09:00"
  },
  "nego_scan": true,
  "nego_scan2": true,
- "notice_last": "2026-12-27T11:15+09:00",
+ "notice_last": "2026-12-27T20:30+09:00",
  "refill": [],
  "rgn_fill": {
   "cursor": null,
@@ -821,6 +817,6 @@
   }
  },
  "thng_mine_fix": true,
- "updated_at": "2026-12-27T20:12:41+09:00",
+ "updated_at": "2026-12-27T20:34:38+09:00",
  "v": 1
 }
