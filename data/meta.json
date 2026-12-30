@@ -754,34 +754,38 @@
   "done": true
  },
  "last_run": {
-  "at": "2026-12-30T20:39:04+09:00",
+  "at": "2026-12-30T21:55:53+09:00",
   "calls": {
    "bid": 495,
    "date": "20261230",
    "scsbid": 204
   },
-  "errors": [],
-  "minutes": 13.0,
+  "errors": [
+   "공고: ApiError: NET: getBidPblancListInfoCnstwk: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1230000/BidPublicInfoService04/getBidPblancListInfoCnstwk?serviceKey=***&type=json&inqryDiv=1&inqryBgnDt=202612282124&inqryEndDt=202612302124&pageNo=1&numOfRows=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f776f888500>, 'Connection to apis.data.go.kr timed out. (connect timeout=15)'))",
+   "최근낙찰: 한도 소진 (network)",
+   "물품최근: 한도 소진 (network)"
+  ],
+  "minutes": 31.5,
   "steps": [
    [
     "공고",
-    0.7,
-    "ok"
+    16.8,
+    "오류"
    ],
    [
     "최근낙찰",
-    0.7,
-    "ok"
+    5.6,
+    "한도"
    ],
    [
     "공고문",
-    8.0,
+    8.7,
     "ok"
    ],
    [
     "물품최근",
-    3.0,
-    "ok"
+    0.0,
+    "한도"
    ]
   ]
  },
@@ -789,7 +793,7 @@
  "mf_scan": true,
  "model": {
   "rows": 188047,
-  "updated_at": "2026-12-30T20:39:17+09:00"
+  "updated_at": "2026-12-30T21:56:04+09:00"
  },
  "nego_scan": true,
  "nego_scan2": true,
@@ -817,6 +821,6 @@
   }
  },
  "thng_mine_fix": true,
- "updated_at": "2026-12-30T20:39:17+09:00",
+ "updated_at": "2026-12-30T21:56:04+09:00",
  "v": 1
 }
