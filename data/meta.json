@@ -145,22 +145,22 @@
   "강원": {
    "done": 30447,
    "failed": 1,
-   "total": 30448
+   "total": 30468
   },
   "경기": {
    "done": 5500,
    "failed": 0,
-   "total": 5500
+   "total": 5510
   },
   "경남": {
    "done": 6337,
    "failed": 0,
-   "total": 6337
+   "total": 6341
   },
   "경북": {
    "done": 4410,
    "failed": 0,
-   "total": 4410
+   "total": 4414
   },
   "광주": {
    "done": 951,
@@ -170,22 +170,22 @@
   "대구": {
    "done": 879,
    "failed": 0,
-   "total": 879
+   "total": 881
   },
   "대전": {
    "done": 787,
    "failed": 0,
-   "total": 787
+   "total": 789
   },
   "부산": {
    "done": 1202,
    "failed": 0,
-   "total": 1202
+   "total": 1203
   },
   "서울": {
    "done": 3338,
    "failed": 0,
-   "total": 3338
+   "total": 3346
   },
   "세종": {
    "done": 205,
@@ -195,7 +195,7 @@
   "울산": {
    "done": 958,
    "failed": 0,
-   "total": 958
+   "total": 959
   },
   "인천": {
    "done": 1145,
@@ -205,27 +205,27 @@
   "전남": {
    "done": 5618,
    "failed": 0,
-   "total": 5618
+   "total": 5625
   },
   "전북": {
    "done": 4198,
    "failed": 0,
-   "total": 4198
+   "total": 4199
   },
   "제주": {
    "done": 701,
    "failed": 0,
-   "total": 701
+   "total": 703
   },
   "충남": {
    "done": 5103,
    "failed": 0,
-   "total": 5103
+   "total": 5106
   },
   "충북": {
    "done": 2748,
    "failed": 0,
-   "total": 2748
+   "total": 2750
   }
  },
  "doc_scan": true,
@@ -754,38 +754,95 @@
   "done": true
  },
  "last_run": {
-  "at": "2026-12-30T21:55:53+09:00",
+  "at": "2026-12-30T23:35:07+09:00",
   "calls": {
    "bid": 495,
    "date": "20261230",
    "scsbid": 204
   },
   "errors": [
-   "공고: ApiError: NET: getBidPblancListInfoCnstwk: HTTPSConnectionPool(host='apis.data.go.kr', port=443): Max retries exceeded with url: /1230000/BidPublicInfoService04/getBidPblancListInfoCnstwk?serviceKey=***&type=json&inqryDiv=1&inqryBgnDt=202612282124&inqryEndDt=202612302124&pageNo=1&numOfRows=100 (Caused by ConnectTimeoutError(<HTTPSConnection(host='apis.data.go.kr', port=443) at 0x7f776f888500>, 'Connection to apis.data.go.kr timed out. (connect timeout=15)'))",
-   "최근낙찰: 한도 소진 (network)",
-   "물품최근: 한도 소진 (network)"
+   "상세: 한도 소진 (network)",
+   "물품최근: 한도 소진 (network)",
+   "물품상세: 한도 소진 (network)",
+   "물품곡선: 한도 소진 (network)",
+   "상세: 한도 소진 (network)"
   ],
-  "minutes": 31.5,
+  "minutes": 97.2,
   "steps": [
    [
-    "공고",
-    16.8,
-    "오류"
-   ],
-   [
-    "최근낙찰",
-    5.6,
-    "한도"
-   ],
-   [
     "공고문",
-    8.7,
+    26.0,
     "ok"
+   ],
+   [
+    "상세",
+    70.7,
+    "한도"
    ],
    [
     "물품최근",
     0.0,
     "한도"
+   ],
+   [
+    "빈달",
+    0.0,
+    "ok"
+   ],
+   [
+    "물품과거",
+    0.0,
+    "ok"
+   ],
+   [
+    "물품상세",
+    0.0,
+    "한도"
+   ],
+   [
+    "물품곡선",
+    0.0,
+    "한도"
+   ],
+   [
+    "지역보강",
+    0.0,
+    "ok"
+   ],
+   [
+    "A값보강",
+    0.0,
+    "ok"
+   ],
+   [
+    "과거낙찰",
+    0.0,
+    "ok"
+   ],
+   [
+    "상세",
+    0.0,
+    "한도"
+   ],
+   [
+    "과거낙찰",
+    0.0,
+    "ok"
+   ],
+   [
+    "옛낙찰",
+    0.0,
+    "ok"
+   ],
+   [
+    "옛상세",
+    0.0,
+    "ok"
+   ],
+   [
+    "업체정보",
+    0.0,
+    "ok"
    ]
   ]
  },
@@ -811,13 +868,13 @@
  "thng_curve": {
   "done": 9509,
   "months": 12,
-  "total": 9509
+  "total": 9557
  },
  "thng_detail": {
   "강원": {
    "done": 2690,
    "failed": 0,
-   "total": 2690
+   "total": 2699
   }
  },
  "thng_mine_fix": true,
