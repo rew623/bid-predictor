@@ -5,9 +5,9 @@
    "scsbid": "https://apis.data.go.kr/1230000/as/ScsbidInfoService"
   },
   "calls": {
-   "bid": 479,
+   "bid": 578,
    "date": "20270102",
-   "scsbid": 202
+   "scsbid": 254
   }
  },
  "backfill": {
@@ -102,13 +102,13 @@
    "세종": 790,
    "울산": 7516,
    "인천": 4377,
-   "전남": 7773,
+   "전남": 7774,
    "전북": 5166,
    "제주": 2178,
    "충남": 6177,
    "충북": 9865
   },
-  "thng_total": 171657
+  "thng_total": 171658
  },
  "detail": {
   "eta_days": 0,
@@ -754,18 +754,18 @@
   "done": true
  },
  "last_run": {
-  "at": "2027-01-02T20:02:59+09:00",
+  "at": "2027-01-02T20:53:57+09:00",
   "calls": {
-   "bid": 479,
+   "bid": 578,
    "date": "20270102",
-   "scsbid": 202
+   "scsbid": 254
   },
   "errors": [],
-  "minutes": 4.0,
+  "minutes": 3.6,
   "steps": [
    [
     "공고",
-    0.2,
+    0.3,
     "ok"
    ],
    [
@@ -780,7 +780,7 @@
    ],
    [
     "물품최근",
-    2.6,
+    2.4,
     "ok"
    ]
   ]
@@ -789,11 +789,11 @@
  "mf_scan": true,
  "model": {
   "rows": 188106,
-  "updated_at": "2027-01-02T20:03:13+09:00"
+  "updated_at": "2027-01-02T20:54:06+09:00"
  },
  "nego_scan": true,
  "nego_scan2": true,
- "notice_last": "2027-01-02T19:58+09:00",
+ "notice_last": "2027-01-02T20:50+09:00",
  "refill": [],
  "rgn_fill": {
   "cursor": null,
@@ -817,6 +817,6 @@
   }
  },
  "thng_mine_fix": true,
- "updated_at": "2027-01-02T20:03:13+09:00",
+ "updated_at": "2027-01-02T20:54:06+09:00",
  "v": 1
 }
